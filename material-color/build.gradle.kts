@@ -31,7 +31,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
  * limitations under the License.
  */
 
-val libraryVersion = "7.0.0"
+val libraryVersion = "8.0.0"
 val composeBomVersion = "2026.12.00"
 
 plugins {
@@ -48,7 +48,7 @@ android {
     }
 
     defaultConfig {
-        minSdk = 21
+        minSdk = 24
         consumerProguardFiles("consumer-rules.pro")
     }
 
