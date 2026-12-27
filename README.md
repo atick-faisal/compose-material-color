@@ -35,12 +35,15 @@ Kotlin:
 ### Step 2:  Add the dependency
 Groovy:
 ```groovy
-    implementation 'com.github.atick-faisal:compose-material-color:7.0.0'
+    implementation 'com.github.atick-faisal:compose-material-color:8.0.0'
 ```
 Kotlin:
 ```kotlin
-    implementation("com.github.atick-faisal:compose-material-color:7.0.0")
+    implementation("com.github.atick-faisal:compose-material-color:8.0.0")
 ```
+
+Version 8.0.0 needs `compileSdk` 37.1 or later and `minSdk` 24 or later. If your app supports older
+Android versions, use 7.0.0.
 
 ### Step 3: Enjoy using Material Colors with Compose
 ```kotlin
